@@ -1,0 +1,81 @@
+/* One plain stylesheet. Clarity over looks. */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  color: #1f2933;
+  background: #f7f8fa;
+}
+
+main {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px 24px 48px;
+}
+
+h1 { margin: 8px 0 4px; font-size: 22px; }
+h2 { margin: 24px 0 8px; font-size: 17px; }
+h3 { margin: 12px 0 6px; font-size: 14px; }
+
+.muted { color: #616e7c; }
+.error { color: #ab091e; font-weight: 600; }
+.notice { font-weight: 600; }
+
+.date-control input { font-size: 14px; padding: 2px 4px; }
+
+/* Status cards */
+.cards { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 16px; }
+.card {
+  min-width: 140px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  background: #fff;
+  border-left: 6px solid #9aa5b1;
+}
+.card-count { font-size: 24px; font-weight: 700; }
+.card-label { color: #3e4c59; }
+
+/* Status colours (cards and badges) */
+.status-stockout { border-color: #c81e1e; }
+.status-stockout-risk { border-color: #d97706; }
+.status-overstock { border-color: #2563eb; }
+.status-healthy-normal { border-color: #15803d; }
+.status-not-assessable { border-color: #6b7280; }
+
+.badge {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 4px;
+  border-left: 4px solid;
+  background: #eef1f4;
+  white-space: nowrap;
+}
+
+.tag { font-size: 12px; font-weight: 600; }
+.tag-warning { color: #92400e; }
+
+/* Tables */
+table { border-collapse: collapse; background: #fff; }
+th, td { padding: 5px 8px; border-bottom: 1px solid #e4e7eb; text-align: left; vertical-align: top; }
+th { background: #eef1f4; font-weight: 600; }
+table.inventory { width: 100%; }
+table.compact { margin-bottom: 4px; }
+td.reason { max-width: 520px; }
+tr.open > td { background: #fff8e6; }
+tr.detail > td { background: #fbfcfd; }
+
+/* Filters */
+.filters { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-bottom: 8px; }
+.filters select { font-size: 13px; }
+.showing { margin: 6px 0 8px; }
+
+/* Row detail */
+.row-detail { padding: 4px 4px 10px; }
+.detail-grid { display: grid; grid-template-columns: repeat(3, minmax(220px, 1fr)); gap: 16px; }
+.item { margin: 2px 0; }
+.item-label { color: #616e7c; }
+
+/* Summary */
+.summary { background: #fff; padding: 4px 16px 12px; border-radius: 6px; margin-top: 16px; }
+.summary-text { white-space: pre-wrap; font-family: inherit; margin: 0; }

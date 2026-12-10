@@ -1,0 +1,14 @@
+# Phase 1: data loading, cleaning and tests.
+pandas==3.1.2
+pytest==9.2.0
+
+# Phase 4: API. uvicorn runs the server. httpx2 is used by FastAPI's test client and,
+# from Phase 6, at runtime for the Gemini call (it checks certificates against the
+# operating system's trust store).
+fastapi==0.165.2
+httpx2==2.18.1
+uvicorn==0.56.0
+
+# Phase 6: reads GEMINI_API_KEY and GEMINI_MODEL from backend/.env.
+# Gemini is called with httpx2 (above), no Gemini SDK.
+python-dotenv==1.2.4

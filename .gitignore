@@ -1,0 +1,23 @@
+# Python virtual environment
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# pytest cache
+.pytest_cache/
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Backend secrets (Gemini API key). Never commit this file.
+backend/.env
+
+# macOS files
+.DS_Store
+__MACOSX/
+
+# Additional test cache
+.pytest_cache/
